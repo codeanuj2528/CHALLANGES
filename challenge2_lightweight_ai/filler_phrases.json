@@ -1,0 +1,39 @@
+{
+    "casual": [
+        "I see...",
+        "Interesting...",
+        "Mm-hmm...",
+        "Right...",
+        "Got it...",
+        "Okay...",
+        "Sure...",
+        "Understood..."
+    ],
+    "thinking": [
+        "Let me think about that...",
+        "Hmm...",
+        "Well...",
+        "You know...",
+        "So...",
+        "Actually..."
+    ],
+    "technical": [
+        "From a technical standpoint...",
+        "In terms of implementation...",
+        "Regarding the architecture...",
+        "Technically speaking..."
+    ],
+    "transitional": [
+        "Moving on...",
+        "Additionally...",
+        "Furthermore...",
+        "On that note...",
+        "Speaking of which..."
+    ],
+    "clarifying": [
+        "To clarify...",
+        "In other words...",
+        "What I mean is...",
+        "Essentially..."
+    ]
+}

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultra-Lightweight AI Demo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🚀 Ultra-Lightweight Client-Side AI</h1>
+            <p>Real-time Summarization & Filler Phrase Generation</p>
+            <div class="metrics-bar">
+                <div class="metric">
+                    <span class="metric-label">Model Size:</span>
+                    <span id="modelSize" class="metric-value">--</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Load Time:</span>
+                    <span id="loadTime" class="metric-value">--</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Avg Latency:</span>
+                    <span id="avgLatency" class="metric-value">--</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Status:</span>
+                    <span id="status" class="metric-value status-loading">Loading...</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <div class="input-section">
+                <h2>💬 Conversation Input</h2>
+                <textarea 
+                    id="conversationInput" 
+                    placeholder="Type or paste a conversation here to see real-time summarization...&#10;&#10;Example:&#10;Speaker 1: I've been working on implementing a new authentication system.&#10;Speaker 2: That sounds interesting. What approach are you taking?&#10;Speaker 1: We're using JWT tokens with refresh token rotation..."
+                    rows="10"
+                ></textarea>
+                <div class="button-group">
+                    <button id="summarizeBtn" class="btn btn-primary">
+                        <span class="btn-icon">✨</span> Summarize
+                    </button>
+                    <button id="clearBtn" class="btn btn-secondary">
+                        <span class="btn-icon">🗑️</span> Clear
+                    </button>
+                    <button id="demoBtn" class="btn btn-accent">
+                        <span class="btn-icon">🎯</span> Load Demo
+                    </button>
+                </div>
+            </div>
+
+            <div class="output-section">
+                <h2>📝 Real-Time Summary</h2>
+                <div id="summaryOutput" class="output-box">
+                    <p class="placeholder">Summary will appear here...</p>
+                </div>
+                <div class="summary-stats">
+                    <span>Inference Time: <strong id="inferenceTime">--</strong></span>
+                    <span>Words Reduced: <strong id="wordsReduced">--</strong></span>
+                </div>
+            </div>
+
+            <div class="filler-section">
+                <h2>💭 Contextual Filler Phrases</h2>
+                <div class="filler-controls">
+                    <label for="fillerCategory">Category:</label>
+                    <select id="fillerCategory">
+                        <option value="casual">Casual</option>
+                        <option value="thinking">Thinking</option>
+                        <option value="technical">Technical</option>
+                        <option value="transitional">Transitional</option>
+                        <option value="clarifying">Clarifying</option>
+                    </select>
+                    <button id="generateFillerBtn" class="btn btn-small">Generate Filler</button>
+                </div>
+                <div id="fillerOutput" class="filler-display">
+                    <p class="placeholder">Click "Generate Filler" to see contextual phrases...</p>
+                </div>
+            </div>
+
+            <div class="performance-section">
+                <h2>📊 Performance Metrics</h2>
+                <div class="chart-container">
+                    <canvas id="latencyChart"></canvas>
+                </div>
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-card-label">Total Inferences</div>
+                        <div class="metric-card-value" id="totalInferences">0</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-card-label">Min Latency</div>
+                        <div class="metric-card-value" id="minLatency">--</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-card-label">Max Latency</div>
+                        <div class="metric-card-value" id="maxLatency">--</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-card-label">Offline Mode</div>
+                        <div class="metric-card-value" id="offlineStatus">✓ Yes</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <p>🎯 Challenge 2: Ultra-Lightweight Client-Side AI | Model runs 100% in your browser | No server processing</p>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web/dist/ort.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

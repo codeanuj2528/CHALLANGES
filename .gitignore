@@ -1,0 +1,6 @@
+.env
+*.env
+__pycache__/
+*.pyc
+venv/
+challenge2_lightweight_ai/models/

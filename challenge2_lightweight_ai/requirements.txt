@@ -1,0 +1,10 @@
+flask>=3.0.0
+flask-cors>=4.0.0
+transformers>=4.35.0
+torch>=2.1.0
+onnx>=1.15.0
+onnxruntime>=1.16.0
+optimum>=1.14.0
+sentencepiece>=0.1.99
+python-dotenv>=1.0.0
+numpy>=1.24.0
